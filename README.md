@@ -16,12 +16,12 @@ Filenames are date-first in the mirror repo for easier chronological sorting. Ea
 | 2026-11-17 | 11/17/26 City Council Meeting | [summary](summary/2026-11-17--cell-service-arts-street-fair.md) | [video](https://www.youtube.com/watch?v=_B7gtXBdTqQ) |
 | 2026-11-12 | 11/12/26 Planning Commission Meeting | [summary](summary/2026-11-12--planning-commission-pine-cherry-replats.md) | [video](https://www.youtube.com/watch?v=ocXLcx3rYj4) |
 | 2026-11-10 | 11/10/26 City Council Meeting | [summary](summary/2026-11-10--court-and-community-engagement.md) | [video](https://www.youtube.com/watch?v=9fV6E_iu2oo) |
+| 2026-11-02 | 11/02/26 City Council Meeting | [summary](summary/2026-11-02--city-council-budget-and-plans.md) | [video](https://www.youtube.com/watch?v=PY73lXa2Pto) |
 | 2026-04-21 | 04/21/26 City Council Meeting | [summary](summary/2026-04-21--city-council-meeting.md) | [video](https://www.youtube.com/watch?v=1JcXT7r5sQU) |
 | 2026-04-14 | 04/14/26 City Council Special Meeting | [summary](summary/2026-04-14--city-council-parks-trails-long-range-plan.md) | [video](https://www.youtube.com/watch?v=FG1SnWOXWz8) |
 | 2026-04-01 | 101 S. Taylor Avenue Video Walkthrough | [summary](summary/2026-04-01--101-s-taylor-avenue-property-purchase.md) | [video](https://www.youtube.com/watch?v=_MrLckt6TJU) |
 | 2026-03-17 | 03/17/26 City Council Special Meeting | [summary](summary/2026-03-17--city-council-water-rates-underpass.md) | [video](https://www.youtube.com/watch?v=L2yG565Y54k) |
 | 2026-03-10 | 03/10/26 City Council Special Meeting | [summary](summary/2026-03-10--city-council-sundance-short-term-rentals.md) | [video](https://www.youtube.com/watch?v=-hUHKbibm9s) |
 | 2026-02-10 | 02/10/26 City Council Special Meeting | [summary](summary/2026-02-10--city-council-real-property-acquisition.md) | [video](https://www.youtube.com/watch?v=el6GMR-fzfA) |
-| 2025-11-10 | 11/10/25 City Council Special Meeting | [summary](summary/2025-11-10--city-council-special-meeting.md) | [video](https://www.youtube.com/watch?v=3GVp6llDuqo) |
 
 <!-- recent-summaries:end -->
