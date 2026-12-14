@@ -14,6 +14,7 @@ Filenames are date-first in the mirror repo for easier chronological sorting. Ea
 | Date | Title | Summary | YouTube |
 |---|---|---|---|
 | 2026-12-11 | 12/11/2026 City Council Executive Session | [summary](summary/2026-12-11--city-council-workplace-investigation.md) | [video](https://www.youtube.com/watch?v=fuJWNaIkxis) |
+| 2026-12-10 | 12/10/26 Planning Commission Meeting | [summary](summary/2026-12-10--open-space-and-bird-imaging-towers.md) | [video](https://www.youtube.com/watch?v=wRbUArWg168) |
 | 2026-12-01 | 12/01/26 City Council Meeting | [summary](summary/2026-12-01--licensing-boards-legislative-agenda.md) | [video](https://www.youtube.com/watch?v=xOGKDVKfI1Q) |
 | 2026-11-17 | 11/17/26 City Council Meeting | [summary](summary/2026-11-17--cell-service-arts-street-fair.md) | [video](https://www.youtube.com/watch?v=_B7gtXBdTqQ) |
 | 2026-11-12 | 11/12/26 Planning Commission Meeting | [summary](summary/2026-11-12--planning-commission-pine-cherry-replats.md) | [video](https://www.youtube.com/watch?v=ocXLcx3rYj4) |
@@ -22,6 +23,5 @@ Filenames are date-first in the mirror repo for easier chronological sorting. Ea
 | 2026-10-27 | 10/27/26 City Council Meeting | [summary](summary/2026-10-27--boards-preservation-e-bike-safety.md) | [video](https://www.youtube.com/watch?v=b2qYBaUywys) |
 | 2026-04-21 | 04/21/26 City Council Meeting | [summary](summary/2026-04-21--city-council-meeting.md) | [video](https://www.youtube.com/watch?v=1JcXT7r5sQU) |
 | 2026-04-14 | 04/14/26 City Council Special Meeting | [summary](summary/2026-04-14--city-council-parks-trails-long-range-plan.md) | [video](https://www.youtube.com/watch?v=FG1SnWOXWz8) |
-| 2026-04-01 | 101 S. Taylor Avenue Video Walkthrough | [summary](summary/2026-04-01--101-s-taylor-avenue-property-purchase.md) | [video](https://www.youtube.com/watch?v=_MrLckt6TJU) |
 
 <!-- recent-summaries:end -->
