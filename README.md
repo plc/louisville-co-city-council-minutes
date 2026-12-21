@@ -13,6 +13,7 @@ Filenames are date-first in the mirror repo for easier chronological sorting. Ea
 
 | Date | Title | Summary | YouTube |
 |---|---|---|---|
+| 2026-12-15 | 12/15/26 City Council Meeting | [summary](summary/2026-12-15--delo-boom-boards-impact-fees.md) | [video](https://www.youtube.com/watch?v=tz5cjFyTW_w) |
 | 2026-12-11 | 12/11/2026 City Council Executive Session | [summary](summary/2026-12-11--city-council-workplace-investigation.md) | [video](https://www.youtube.com/watch?v=fuJWNaIkxis) |
 | 2026-12-10 | 12/10/26 Planning Commission Meeting | [summary](summary/2026-12-10--open-space-and-bird-imaging-towers.md) | [video](https://www.youtube.com/watch?v=wRbUArWg168) |
 | 2026-12-01 | 12/01/26 City Council Meeting | [summary](summary/2026-12-01--licensing-boards-legislative-agenda.md) | [video](https://www.youtube.com/watch?v=xOGKDVKfI1Q) |
@@ -22,6 +23,5 @@ Filenames are date-first in the mirror repo for easier chronological sorting. Ea
 | 2026-11-02 | 11/02/26 City Council Meeting | [summary](summary/2026-11-02--city-council-budget-and-plans.md) | [video](https://www.youtube.com/watch?v=PY73lXa2Pto) |
 | 2026-10-27 | 10/27/26 City Council Meeting | [summary](summary/2026-10-27--boards-preservation-e-bike-safety.md) | [video](https://www.youtube.com/watch?v=b2qYBaUywys) |
 | 2026-04-21 | 04/21/26 City Council Meeting | [summary](summary/2026-04-21--city-council-meeting.md) | [video](https://www.youtube.com/watch?v=1JcXT7r5sQU) |
-| 2026-04-14 | 04/14/26 City Council Special Meeting | [summary](summary/2026-04-14--city-council-parks-trails-long-range-plan.md) | [video](https://www.youtube.com/watch?v=FG1SnWOXWz8) |
 
 <!-- recent-summaries:end -->
